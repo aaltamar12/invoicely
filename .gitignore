@@ -1,0 +1,14 @@
+/.bundle
+/log/*
+!/log/.keep
+/tmp
+/vendor/bundle
+node_modules/
+.env
+.env.*
+!.env.example
+db/*.sqlite3
+coverage/
+public/packs
+*.swp
+.DS_Store
